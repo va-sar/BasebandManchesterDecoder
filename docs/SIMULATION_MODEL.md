@@ -54,7 +54,7 @@ where:
 If the sample rate is $F_s$ and the bit rate is $R_b$, the integer samples per bit are:
 
 $$
-N_b = \operatorname{round}\left(\frac{F_s}{R_b}\right)
+N_b = \mathrm{round}\left(\frac{F_s}{R_b}\right)
 $$
 
 The generator requires an even $N_b$ so both Manchester half-bits contain the same number of samples.
@@ -153,11 +153,11 @@ The simulation should define $P_s$ from the active frame region rather than from
 The generated I and Q components are scaled to a controlled fraction of full scale, quantized, and saturated:
 
 $$
-q_I[n] = \operatorname{sat}_{16}\left(\operatorname{round}(sI[n]2^{15})\right)
+q_I[n] = \mathrm{sat}_{16}\left(\mathrm{round}(sI[n]2^{15})\right)
 $$
 
 $$
-q_Q[n] = \operatorname{sat}_{16}\left(\operatorname{round}(sQ[n]2^{15})\right)
+q_Q[n] = \mathrm{sat}_{16}\left(\mathrm{round}(sQ[n]2^{15})\right)
 $$
 
 with signed limits:
