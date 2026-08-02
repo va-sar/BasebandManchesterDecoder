@@ -126,11 +126,11 @@ $$
 A small guard interval is removed around the center transition. The receiver computes:
 
 $$
-\mu_1[i] = \operatorname{mean}(\text{first guarded half})
+\mu_1[i] = \mathrm{mean}(\mathrm{first\ guarded\ half})
 $$
 
 $$
-\mu_2[i] = \operatorname{mean}(\text{second guarded half})
+\mu_2[i] = \mathrm{mean}(\mathrm{second\ guarded\ half})
 $$
 
 and the decision metric:
